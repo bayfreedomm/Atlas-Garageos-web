@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T22:08:02.385Z",
+  "generatedAt": "2026-11-29T11:53:11.930Z",
   "disclaimer": "Prices are averages from public or official sources — a national dataset where the source says so, an Atlas monitored sample of selected stations otherwise. They are a reference figure, never a live quote for a specific station.",
   "es": {
     "status": "fresh",
@@ -7,32 +7,32 @@
       {
         "id": "e5",
         "label": "Gasolina 95 E5",
-        "value": 1.495,
-        "sampleSize": 10974
+        "value": 1.493,
+        "sampleSize": 10977
       },
       {
         "id": "e5_98",
         "label": "Gasolina 98 E5",
-        "value": 1.692,
-        "sampleSize": 5517
+        "value": 1.688,
+        "sampleSize": 5518
       },
       {
         "id": "diesel",
         "label": "Gasóleo A",
-        "value": 1.727,
-        "sampleSize": 11322
+        "value": 1.724,
+        "sampleSize": 11325
       },
       {
         "id": "dieselPremium",
         "label": "Gasóleo Premium",
-        "value": 1.824,
-        "sampleSize": 5913
+        "value": 1.821,
+        "sampleSize": 5915
       }
     ],
     "source": "Ministerio para la Transición Ecológica (official national dataset, no key)",
     "sourceUrl": "https://sedeaplicaciones.minetur.gob.es/ServiciosRestCarburantes/PreciosCarburantes/EstacionesTerrestres/",
-    "lastAttemptAt": "2026-11-28T22:07:43.541Z",
-    "lastSuccessAt": "2026-11-28T22:07:43.541Z"
+    "lastAttemptAt": "2026-11-29T11:52:42.509Z",
+    "lastSuccessAt": "2026-11-29T11:52:42.509Z"
   },
   "de": {
     "status": "fresh",
@@ -79,8 +79,8 @@
     ],
     "source": "U.S. Energy Information Administration (EIA), Weekly Retail Gasoline and Diesel Prices (official, weekly average) — public weekly table (regular and diesel)",
     "sourceUrl": "https://www.eia.gov/petroleum/gasdiesel/",
-    "lastAttemptAt": "2026-11-28T22:07:43.584Z",
-    "lastSuccessAt": "2026-11-28T22:07:43.584Z",
+    "lastAttemptAt": "2026-11-29T11:52:42.561Z",
+    "lastSuccessAt": "2026-11-29T11:52:42.561Z",
     "weekOf": "2026-11-23"
   }
 }
