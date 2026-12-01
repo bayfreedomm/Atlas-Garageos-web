@@ -674,6 +674,15 @@
         "diesel": 1.718,
         "dieselPremium": 1.816
       }
+    },
+    {
+      "date": "2026-12-01",
+      "products": {
+        "e5": 1.482,
+        "e5_98": 1.679,
+        "diesel": 1.714,
+        "dieselPremium": 1.811
+      }
     }
   ],
   "de": [
