@@ -847,6 +847,19 @@
           "perGallon": 5.474
         }
       }
+    },
+    {
+      "weekOf": "2026-12-07",
+      "products": {
+        "regular": {
+          "perLitre": 0.915,
+          "perGallon": 3.464
+        },
+        "diesel": {
+          "perLitre": 1.396,
+          "perGallon": 5.286
+        }
+      }
     }
   ]
 }
