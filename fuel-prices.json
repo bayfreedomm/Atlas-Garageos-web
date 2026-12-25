@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:38:01.314Z",
+  "generatedAt": "2026-12-25T01:18:04.016Z",
   "disclaimer": "Prices are averages from public or official sources — a national dataset where the source says so, an Atlas monitored sample of selected stations otherwise. They are a reference figure, never a live quote for a specific station.",
   "es": {
     "status": "stale",
@@ -31,7 +31,7 @@
     ],
     "source": "Ministerio para la Transición Ecológica (official national dataset, no key)",
     "sourceUrl": "https://sedeaplicaciones.minetur.gob.es/ServiciosRestCarburantes/PreciosCarburantes/EstacionesTerrestres/",
-    "lastAttemptAt": "2026-12-24T20:38:00.724Z",
+    "lastAttemptAt": "2026-12-25T01:18:03.073Z",
     "lastSuccessAt": "2026-12-02T06:52:25.081Z",
     "note": "Refresh failed (HTTP 503); showing last known value from 2026-12-02T06:52:25.081Z"
   },
@@ -80,7 +80,7 @@
     ],
     "source": "U.S. Energy Information Administration (EIA), Weekly Retail Gasoline and Diesel Prices (official, weekly average) — public weekly table (regular and diesel)",
     "sourceUrl": "https://www.eia.gov/petroleum/gasdiesel/",
-    "lastAttemptAt": "2026-12-24T20:38:00.757Z",
+    "lastAttemptAt": "2026-12-25T01:18:03.228Z",
     "lastSuccessAt": "2026-12-18T19:44:53.249Z",
     "note": "Refresh failed (HTTP 403 for EIA public weekly page); showing last known value from 2026-12-18T19:44:53.249Z",
     "weekOf": "2026-12-14"
